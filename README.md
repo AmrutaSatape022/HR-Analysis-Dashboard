@@ -1,8 +1,8 @@
 # HR Analytics Dashboard
 
 A Tableau dashboard that analyses employee attrition (employees leaving the company) by department, gender, age and education.
+![alt text](<Dashboard 2.png>)
 
-![HR Analysis Dashboard](Dashboard_2.png)
 
 ## Key figures
 | Measure | Value |
